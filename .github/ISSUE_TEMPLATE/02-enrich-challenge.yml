@@ -1,0 +1,93 @@
+
+name: "Enrich an existing challenge"
+description: "Add references, benchmarks, experimental resources, or insights to an existing challenge."
+title: "[Contribution] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Enrich an existing challenge
+
+        Research challenges become more useful when the community contributes
+        relevant literature, experimental settings, benchmarks, datasets,
+        simulators, evaluation protocols, and practical insights.
+
+        You do not need to provide a complete solution.
+
+  - type: input
+    id: challenge_link
+    attributes:
+      label: Related challenge
+      description: "Link to the GitHub issue or describe the challenge this contribution relates to."
+      placeholder: "https://github.com/lebrice/Sequoia/issues/..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: contribution_type
+    attributes:
+      label: Type of contribution
+      multiple: true
+      options:
+        - Relevant paper or literature review
+        - Dataset or experimental data
+        - Simulator or digital twin
+        - Experimental platform or testbed
+        - Benchmark or evaluation protocol
+        - Metric or statistical methodology
+        - Practical insight from experimental science
+        - Related research challenge
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: contribution
+    attributes:
+      label: Description of the contribution
+      description: |
+        Explain what you would like to add and how it helps clarify,
+        formulate, evaluate, or address the challenge.
+      placeholder: "Describe your contribution and its relevance."
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: References and links
+      description: "Provide papers, repositories, datasets, documentation, or other relevant resources."
+      placeholder: |
+        - Title:
+        - Authors:
+        - DOI / URL:
+        - Repository or dataset:
+    validations:
+      required: false
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence or practical experience
+      description: |
+        If relevant, describe experimental results, empirical observations,
+        or practical experience supporting this contribution.
+      placeholder: "What does this resource or evidence tell us?"
+    validations:
+      required: false
+
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Limitations and open questions
+      description: "Are there assumptions, limitations, or unresolved questions worth highlighting?"
+    validations:
+      required: false
+
+  - type: input
+    id: contributor
+    attributes:
+      label: Contributor / affiliation
+      placeholder: "Optional"
+    validations:
+      required: false
