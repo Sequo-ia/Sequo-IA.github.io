@@ -1,0 +1,119 @@
+
+name: "Contribute a research response"
+description: "Share a method, theoretical result, benchmark, or experimental study addressing an open challenge."
+title: "[Research contribution] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Contribute a research response
+
+        This form is intended for contributions addressing challenges in
+        reinforcement learning and experimental sciences.
+
+        Contributions may include theoretical analyses, algorithms,
+        statistical methods, benchmarks, simulators, experimental studies,
+        or reproducible comparisons.
+
+        Work in progress and preliminary results are welcome.
+
+  - type: input
+    id: challenge_link
+    attributes:
+      label: Related research challenge
+      description: "Link to the challenge this contribution addresses, if available."
+      placeholder: "https://github.com/lebrice/Sequoia/issues/..."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: contribution_type
+    attributes:
+      label: Type of contribution
+      multiple: true
+      options:
+        - New algorithm or learning method
+        - Statistical analysis or theoretical guarantee
+        - Benchmark or evaluation methodology
+        - Simulator or experimental environment
+        - Experimental validation or case study
+        - Reproducible comparison of existing methods
+        - Position paper or research perspective
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: contribution_title
+    attributes:
+      label: Title of the work
+      placeholder: "Title of the paper, project, or contribution"
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: |
+        Explain the main idea, the problem addressed, and the expected
+        or demonstrated contribution.
+      placeholder: "Briefly describe the research contribution."
+    validations:
+      required: true
+
+  - type: textarea
+    id: methodology
+    attributes:
+      label: Methodology and assumptions
+      description: |
+        Describe the proposed method, theoretical framework, experimental
+        protocol, or benchmark. Specify important assumptions where possible.
+      placeholder: "What is the approach, and under which assumptions does it apply?"
+    validations:
+      required: false
+
+  - type: textarea
+    id: results
+    attributes:
+      label: Results and evidence
+      description: |
+        Summarize theoretical guarantees, empirical findings, or preliminary
+        evidence. If relevant, explain how the contribution compares with
+        existing approaches.
+      placeholder: "What has been established or observed?"
+    validations:
+      required: false
+
+  - type: textarea
+    id: reproducibility
+    attributes:
+      label: Reproducibility and resources
+      description: |
+        Provide links to code, data, simulators, experimental protocols,
+        or other resources needed to reproduce or extend the work.
+      placeholder: |
+        - Paper / preprint:
+        - Code repository:
+        - Dataset / simulator:
+        - Experimental protocol:
+    validations:
+      required: false
+
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Limitations and next steps
+      description: |
+        What remains unresolved? What would be needed to validate,
+        extend, or transfer this contribution to other experimental settings?
+    validations:
+      required: false
+
+  - type: input
+    id: contributors
+    attributes:
+      label: Contributors / affiliation
+      placeholder: "Names, institutions, or research groups"
+    validations:
+      required: false
