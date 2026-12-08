@@ -1,0 +1,146 @@
+
+name: "Propose a research challenge"
+description: "Identify an open problem at the intersection of reinforcement learning and experimental sciences."
+title: "[Challenge] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Propose a research challenge
+
+        We welcome challenges arising from real scientific experimentation:
+        biology, medicine, chemistry, physics, materials science, ecology,
+        agriculture, neuroscience, and other experimental domains.
+
+        You do not need to propose a complete RL formulation or a solution.
+        A clear description of the scientific problem is already valuable.
+
+  - type: input
+    id: challenge_title
+    attributes:
+      label: Challenge title
+      description: "A short, informative title."
+      placeholder: "e.g. Learning under costly and delayed experimental feedback"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: scientific_domain
+    attributes:
+      label: Scientific domain
+      description: "Which field does this challenge concern?"
+      multiple: true
+      options:
+        - Biology and biotechnology
+        - Medicine and clinical sciences
+        - Chemistry and drug discovery
+        - Physics and materials science
+        - Energy and engineering
+        - Ecology and environmental sciences
+        - Agriculture and food sciences
+        - Neuroscience and cognitive sciences
+        - Social and behavioral sciences
+        - Other / interdisciplinary
+    validations:
+      required: true
+
+  - type: textarea
+    id: scientific_context
+    attributes:
+      label: Scientific context and motivation
+      description: |
+        Describe the scientific question or experimental process.
+        What are scientists trying to understand, discover, optimize, or control?
+      placeholder: "Describe the scientific context and why the problem matters."
+    validations:
+      required: true
+
+  - type: textarea
+    id: decision_problem
+    attributes:
+      label: The sequential decision-making problem
+      description: |
+        What decisions must be made, and how do they influence subsequent
+        observations or experiments? If possible, describe actions, observations,
+        outcomes, and the objective.
+      placeholder: "For example: choose an experiment, observe its outcome, update a model, and choose the next experiment."
+    validations:
+      required: false
+
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Experimental constraints
+      description: |
+        What makes this problem difficult in practice?
+        Consider experimental cost, time, safety, limited observations,
+        delayed feedback, non-stationarity, partial observability,
+        human intervention, or imperfect simulators.
+      placeholder: "Describe the constraints that a realistic method must handle."
+    validations:
+      required: false
+
+  - type: textarea
+    id: open_questions
+    attributes:
+      label: What are the open research questions?
+      description: |
+        What remains difficult or unsolved? Why are existing approaches
+        insufficient for this setting?
+      placeholder: "List the main methodological or scientific difficulties."
+    validations:
+      required: true
+
+  - type: textarea
+    id: related_work
+    attributes:
+      label: Related work and references
+      description: |
+        Add relevant papers, existing methods, or related research challenges.
+        Links, DOIs, and arXiv identifiers are welcome.
+      placeholder: |
+        - Paper:
+        - DOI / URL:
+        - Related methods:
+    validations:
+      required: false
+
+  - type: textarea
+    id: resources
+    attributes:
+      label: Available experimental resources
+      description: |
+        Are there existing datasets, simulators, experimental platforms,
+        protocols, or collaborators that could help study this challenge?
+      placeholder: "Describe available resources, or indicate what would be needed."
+    validations:
+      required: false
+
+  - type: textarea
+    id: progress
+    attributes:
+      label: What would constitute meaningful progress?
+      description: |
+        What would a useful contribution look like?
+        For example: a benchmark, a theoretical guarantee, a new algorithm,
+        an experimental validation, or a reproducible comparison.
+      placeholder: "Describe possible outcomes or success criteria."
+    validations:
+      required: false
+
+  - type: input
+    id: contributor
+    attributes:
+      label: Contributor / affiliation
+      description: "Optional."
+      placeholder: "Name, institution, or research group"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Before submitting
+      options:
+        - label: "I understand that this proposal will be publicly discussed as part of a community research agenda."
+          required: true
