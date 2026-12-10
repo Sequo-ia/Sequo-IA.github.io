@@ -1,5 +1,6 @@
-# Sequo-IA.github.io
-SEQUential On-World experimentation, Inference and Adaptative processes (SEQUOIA) is an International Research Consortium dedicated to Sequential Science
+#     SequoiaExperimentationGroup.github.io
+
+SEQUential Optimization, Inference and Adaptative (SEQUOIA) Experimentation group  is an International Research Consortium dedicated to Sequential Science
 
 SEQUOIA: Learning what to experiment next
 
