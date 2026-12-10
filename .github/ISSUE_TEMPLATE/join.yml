@@ -1,0 +1,107 @@
+
+name: Join the SEQUOIA community
+description: Introduce yourself and connect with practitioners in sequential experimentation across the experimental sciences.
+title: "[Community] "
+labels:
+  - community
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your interest in SEQUOIA.
+
+        SEQUOIA aims to connect people who design, conduct, support, or use experiments across the experimental sciences, and who are interested in sequential and adaptive approaches to experimentation.
+
+        Please share a few details so that we can get in touch and understand your scientific context. **Do not include confidential or sensitive personal information.** This is a public GitHub issue: the information you provide will be visible to people who can access this repository.
+
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Your name as you would like it to appear in the community.
+      placeholder: First name and family name
+    validations:
+      required: true
+
+  - type: input
+    id: email
+    attributes:
+      label: Email address
+      description: An address at which the SEQUOIA organizers can contact you. It will be visible to people with access to this public issue.
+      placeholder: name@university.edu
+    validations:
+      required: true
+
+  - type: input
+    id: institution
+    attributes:
+      label: University or institution
+      description: Your university, research institute, organization, or company; include your department, laboratory, or team if relevant.
+      placeholder: University / institution / laboratory
+    validations:
+      required: true
+
+  - type: input
+    id: institution_website
+    attributes:
+      label: Institution website
+      description: Optional link to your university, institute, laboratory, or team.
+      placeholder: https://...
+    validations:
+      required: false
+
+  - type: input
+    id: institution_logo
+    attributes:
+      label: Institution logo (optional URL)
+      description: If available, provide a public URL to an official logo image. Alternatively, you can add the logo to the issue after submitting it by dragging and dropping the image into a comment.
+      placeholder: https://...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: experimental_science
+    attributes:
+      label: Experimental science domain
+      description: Select all domains relevant to your work. You can provide more detail in the next field.
+      multiple: true
+      options:
+        - Agriculture and agroecology
+        - Biology and biotechnology
+        - Medicine and health
+        - Neuroscience and cognitive sciences
+        - Ecology, biodiversity, and environmental sciences
+        - Physics and chemistry
+        - Materials science and engineering
+        - Education and learning sciences
+        - Social sciences and humanities
+        - Other / interdisciplinary
+    validations:
+      required: true
+
+  - type: textarea
+    id: scientific_context
+    attributes:
+      label: Your experimental context
+      description: Briefly describe the experiments, scientific questions, or experimental processes you work on.
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: What brings you to SEQUOIA?
+      description: What would you like to get from, or contribute to, the community? For example, exchanging practices, sharing experimental challenges, exploring adaptive designs, or collaborating on projects.
+      render: markdown
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: contact_consent
+    attributes:
+      label: Contact
+      options:
+        - label: I agree to be contacted by the SEQUOIA organizers about community activities using the email address provided above.
+          required: true
