@@ -1,6 +1,10 @@
 
-blank_issues_enabled: true
+blank_issues_enabled: false
+
 contact_links:
-  - name: "RL for Experimental Sciences"
+  - name: SEQUOIA website
+    url: https://sequoiaexperimentationgroup.github.io/
+    about: Learn more about the SEQUOIA community and its activities.
+  - name: RL for Experimental Sciences
     url: https://rl-experimental-sciences-workshop.github.io/
-    about: "Learn about the workshop and the community research agenda."
+    about: Learn about the workshop and the community research agenda.
