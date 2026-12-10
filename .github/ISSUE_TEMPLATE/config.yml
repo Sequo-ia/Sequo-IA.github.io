@@ -3,7 +3,7 @@ blank_issues_enabled: false
 
 contact_links:
   - name: SEQUOIA XS group website
-    url: https://sequoiaxsgroup.github.io/
+    url: https://sequoia-experimental-sciences-group.github.io/
     about: Learn more about the SEQUOIA community and its activities.
   - name: RL for Experimental Sciences
     url: https://rl-experimental-sciences-workshop.github.io/
