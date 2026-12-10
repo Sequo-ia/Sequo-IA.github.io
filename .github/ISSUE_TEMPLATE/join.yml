@@ -1,5 +1,5 @@
 
-name: Join the SEQUOIA community
+name: Join the SEQUOIA XS community
 description: Introduce yourself and connect with practitioners in sequential experimentation across the experimental sciences.
 title: "[Community] "
 labels:
@@ -28,7 +28,7 @@ body:
     id: email
     attributes:
       label: Email address
-      description: An address at which the SEQUOIA organizers can contact you. It will be visible to people with access to this public issue.
+      description: An address at which the SEQUOIA XS organizers can contact you. It will be visible to people with access to this public issue.
       placeholder: name@university.edu
     validations:
       required: true
@@ -92,7 +92,7 @@ body:
   - type: textarea
     id: motivation
     attributes:
-      label: What brings you to SEQUOIA?
+      label: What brings you to SEQUOIA XS group?
       description: What would you like to get from, or contribute to, the community? For example, exchanging practices, sharing experimental challenges, exploring adaptive designs, or collaborating on projects.
       render: markdown
     validations:
@@ -103,5 +103,5 @@ body:
     attributes:
       label: Contact
       options:
-        - label: I agree to be contacted by the SEQUOIA organizers about community activities using the email address provided above.
+        - label: I agree to be contacted by the SEQUOIA XS organizers about community activities using the email address provided above.
           required: true
