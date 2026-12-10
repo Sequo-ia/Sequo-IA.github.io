@@ -5,6 +5,9 @@ contact_links:
   - name: SEQUOIA XS group website
     url: https://sequoia-experimental-sciences-group.github.io/
     about: Learn more about the SEQUOIA community and its activities.
+  - name: MARLRL group website
+    url: https://marlelgroup.github.io/
+    about: Learn more about the MARLRL community and its activities.
   - name: RL for Experimental Sciences
     url: https://rl-experimental-sciences-workshop.github.io/
     about: Learn about the workshop and the community research agenda.
