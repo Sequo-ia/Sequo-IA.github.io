@@ -1,6 +1,6 @@
-#     SequoiaExperimentationGroup.github.io
+#     SequoiaXSGroup.github.io
 
-SEQUential Optimization, Inference and Adaptative (SEQUOIA) Experimentation group  is an International Research Consortium dedicated to Sequential Science
+SEQUential Optimization, Inference and Adaptative processes (SEQUOIA) for Experimental Sciences group  is an International Research Consortium dedicated to Sequential Science
 
 SEQUOIA: Learning what to experiment next
 
